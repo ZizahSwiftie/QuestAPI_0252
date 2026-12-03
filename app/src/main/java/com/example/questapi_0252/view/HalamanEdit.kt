@@ -10,7 +10,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.questapi_0252.uicontroller.route.DestinasiEdit
 import com.example.questapi_0252.viewmodel.EditViewModel
-import com.example.questapi_0252.viewmodel.provider.PenyediaViewModel
+import com.example.questapi_0252.viewmodel.PenyediaViewModel
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
