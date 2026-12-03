@@ -1,7 +1,6 @@
-package com.example.questapi_0252.route
+package com.example.questapi_0252.uicontroller.route
 
 import com.example.questapi_0252.R
-import com.example.questapi_0252.route.DestinasiNavigasi
 
 object DestinasiEntry : DestinasiNavigasi {
     override val route = "item_entry"
