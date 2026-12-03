@@ -26,10 +26,10 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.questapi_0252.R
 import com.example.questapi_0252.uicontroller.route.DestinasiEntry
-import com.example.questapi_0252.viewmodel.DetailSiswa
 import com.example.questapi_0252.viewmodel.EntryViewModel
 import com.example.questapi_0252.viewmodel.PenyediaViewModel
-import com.example.questapi_0252.viewmodel.UIStateSiswa
+import com.example.questapi_0252.modeldata.DetailSiswa
+import com.example.questapi_0252.modeldata.UIStateSiswa
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
