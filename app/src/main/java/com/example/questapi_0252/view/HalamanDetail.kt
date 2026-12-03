@@ -38,7 +38,7 @@ import com.example.questapi_0252.modeldata.DataSiswa
 import com.example.questapi_0252.uicontroller.route.DestinasiDetail
 import com.example.questapi_0252.viewmodel.DetailViewModel
 import com.example.questapi_0252.viewmodel.StatusUIDetail
-import com.example.questapi_0252.viewmodel.provider.PenyediaViewModel
+import com.example.questapi_0252.viewmodel.PenyediaViewModel
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
